@@ -7,7 +7,7 @@
   "require": {
     "php": ">=8.1",
     "aws/aws-sdk-php": "^3.281",
-    "nesbot/carbon": "^2.70",
+    "nesbot/carbon": "^3.15",
     "wildbit/postmark-php": "^4.0"
   },
   "autoload": {
